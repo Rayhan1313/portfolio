@@ -1,0 +1,504 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+body{
+    margin: 0;
+    font-family: "Fira Sans","Montserrat", "Satisfy" ,sans-serif;
+    background-color: #f3f3f3;
+}
+h1{
+    font-size: 40px;
+    
+    text-align: center;
+}
+h2{
+    font-size: 30px;
+    /* color: white; */
+    text-align: center;
+}
+p{
+    font-size: 17px;
+    /* color: white; */
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px; 
+    font-weight: bold;
+}
+
+.dotted-hr{
+    border: 6px dotted #f3f3f3;
+    border-bottom: none;
+    width: 80px;
+}
+
+[class*="col-"]{
+    float: left;
+    padding: 10px;
+}
+[class*="col-"]{
+    width: 100%;
+}
+
+.navbar{
+    /* padding: 20px; */
+    text-align: center;
+     background-color: #0C6168;
+    padding: 1% 7%;
+
+
+}
+
+
+
+
+
+.nav-logo img{
+    width: 120px;
+    height: 100px;
+    text-align: center;
+}
+
+.nav-header{
+    text-align: center;
+    color: #f3f3f3;
+    
+}
+
+.nav-link{
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+
+   
+
+}
+.nav-link a{   
+    padding: 5px 8px;
+     margin: 3px 5px;
+     border-radius: 10px;
+     font-weight: bold;
+}
+.nav-link a:hover{
+    background-color: black;
+}
+
+.navbar::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+
+.profile{
+    margin-top: 140px;
+     margin-bottom: 160px;
+    position : relative;
+    text-align: center;
+    
+}
+
+.profile-top-img{
+    height: 110px;
+    width: 130px;
+    position: absolute;
+    top: -140px;
+    right: 49px;
+    transition: transform .8s linear;
+}
+.profile-top-img:hover{
+    transform: rotate(360deg);
+}
+.profile-body{
+    text-align: center;
+    margin: 0 auto;
+    width: 90%;
+}
+
+
+.profile-bottom-img{
+    height: 110px;
+    width: 130px;
+    position: absolute;
+    left: 55px;
+    bottom: -140px;
+    transition: transform .8s linear;
+}
+
+.profile-bottom-img:hover{
+    transform: rotate(360deg);
+}
+
+.profile-body h1{
+    text-align: center;
+    /* width: 90%; */
+    margin: 0 auto;
+    font-family: "satisfy", cursive;
+    font-size: 55px;
+    padding: 10px 10px;
+    margin: 15px auto;
+}
+
+.profile-body p{
+    text-align: center;
+    /* width: 80%; */
+    margin: 0 auto;
+    color: rgb(46, 45, 45);
+    font-size: 17px;
+    color: grey;
+    /* font-weight: bold; */
+    /* font-size: 2px; */
+    
+}
+
+.profile::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+.aboutme{
+   
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px 30px;
+    background-color: #39A4AC;
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+}
+
+.aboutme h2{
+    text-align: center;
+    color: white;
+}
+
+.aboutme-image img{
+    margin-top: 20px;
+    width: 290px;
+    height: 260px;
+    border: 6px solid white;
+    border-radius: 50%;
+}
+
+
+.aboutme-description{
+    text-align: center;
+}
+.cv-button{
+    border: none;   
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #052D2F;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+.aboutme::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+/* *professional-experience design starts here  */
+
+
+.professional-experience{
+    padding: 1% 0;
+}
+.professional-experience .card{
+    background-color: #a39e9e;
+    padding: 10px 10px;
+    border: 2px groove black;
+    border-radius: 10px;
+    transition: .7s linear;
+    height: 850px;
+}
+
+.professional-experience .card:hover{
+    box-shadow: 0px 2px 20px 5px black;
+}
+
+.card-img{
+ 
+    text-align: center;
+}
+
+.card-img img{
+       margin-top: 20px;
+       width: 100px;
+}
+
+.card-img .rounded{
+    border: 5px solid white;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+
+.card-header{
+    background-color: #616161;
+    color: white;
+    text-align: center;
+    padding: 2px;
+    margin-top: 10px;
+    border: none;
+     border-radius: 10px;
+}
+
+.professional-experience::after{
+    padding: 1% 0;
+}
+
+.professional-experience::after{
+    clear: both;
+    content: "";
+    display: table;
+}
+/* *professional-experience design ends here  */
+
+
+
+/* *skills section starts here   */
+
+.skill-section{
+    padding-right: 45px;
+}
+
+.skill-section li{
+    list-style: none;
+    margin: 30px 10px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.skill-section li::before{
+    content: "";
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0px;
+    background-color: rgb(86,86,153,0.6);
+    width: 100%;
+    height: 16px;
+    border-radius: 1000px;
+}
+
+.skill-section li::after{
+    content: "";
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0px;
+    background-color: rgb(86,86,153,1);
+    width: 0;
+    height: 16px;
+    border-radius: 1000px;
+
+    animation-duration: 2.6s;
+    animation-delay: 1.5s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+}
+
+
+.skill-section li.html::after{
+    animation-name: html;
+}
+@keyframes html{
+    to{
+        width: 90%;
+    }
+}
+
+.skill-section li.css::after{
+    animation-name: css;
+}
+@keyframes css{
+    to{
+        width: 70%;
+    }
+}
+
+.skill-section li.js::after{
+    animation-name: js;
+}
+@keyframes js{
+    to{
+        width: 50%;
+    }
+}
+
+
+.skill-section li.bs::after{
+    animation-name: bs;
+}
+@keyframes bs{
+    to{
+        width: 100%;
+    }
+}
+
+.skill-section li.jquery::after{
+    animation-name: jquery;
+}
+@keyframes jquery{
+    to{
+        width: 40%;
+    }
+}
+
+.skill-section li.php::after{
+    animation-name: php;
+}
+@keyframes php{
+    to{
+        width: 76%;
+    }
+}
+.skill-section li.mysql::after{
+    animation-name: mysql;
+}
+@keyframes mysql{
+    to{
+        width: 95%;
+    }
+}
+
+.skill-section li.git::after{
+    animation-name: git;
+}
+
+@keyframes git{
+    to{
+        width: 20%;
+    }
+}
+
+/* *skills section ends here   */
+
+/* *contact section starts here   */
+.achievement-scection{
+    padding: 4% 7%;
+    background-color: #39A4AC;
+    color: white;
+    text-align: center;
+}
+
+
+.achievement p{
+    text-align: justify;
+}
+
+.contact{
+    text-align: center;
+}
+
+.contact input, textarea{
+    width: 100%;
+    padding: 13px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    resize: none;
+    
+}
+
+.contact button{
+    border: none;
+    padding: 15px;
+    font-size: 15px;
+    margin: 10px 17px;
+    border-radius: 15px;
+    color: white;
+    background-color: #052D2F;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100px;
+}
+
+.contact-link{
+    text-align: center;
+}
+.media-links{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.media-links .btn{
+ 
+    
+   
+    border: none;
+    
+    border-radius: 25px;
+   
+    cursor: pointer;
+    font-size: 32px;
+     padding: 5px;
+      margin:10px 8px;
+      width: 50px;
+    background-color: white;
+}
+.media-links .btn:hover{
+    
+    background-color: gray;
+    
+}
+
+
+.achievement-scection::after{
+    clear: both;
+    content: "";
+    display: table;
+}
+
+
+
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.footer .footer-data{
+    text-align: center;
+    
+}
+
+.footer .footer-data a{
+    text-align: center;
+    display: block;
+    margin: 12px 0px;
+    font-size: 15px;
+    font-weight: bold;
+    
+}
+
+.footer .footer-data a:hover{
+    color: gray;
+    
+}
+
+.footer-owner{
+    font-weight: bold;
+}
+
+
+.footer::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
